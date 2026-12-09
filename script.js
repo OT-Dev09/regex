@@ -34,3 +34,15 @@ const login = () => {
         alert("you're good to go")
     }
 }
+
+const dummyUsers = ['ade','oba','tope','bolu','ire']
+
+const search = () =>{
+    const userInput = 'a'
+    const searchRegex = new RegExp(userInput,'gi')
+    const searchResult = dummyUsers.filter((item,index)=> searchRegex.test(item))
+    console.log(searchResult);
+    
+}
+
+search()
